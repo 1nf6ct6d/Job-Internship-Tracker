@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/jit/__init__.py
+src/jit/logging_config.py
+src/jit/main.py
+src/jit/settings.py
+src/jit/connectors/__init__.py
+src/jit/core/__init__.py
+src/jit/core/filtering.py
+src/jit/storage/__init__.py
+src/job_internship_tracker.egg-info/PKG-INFO
+src/job_internship_tracker.egg-info/SOURCES.txt
+src/job_internship_tracker.egg-info/dependency_links.txt
+src/job_internship_tracker.egg-info/requires.txt
+src/job_internship_tracker.egg-info/top_level.txt
